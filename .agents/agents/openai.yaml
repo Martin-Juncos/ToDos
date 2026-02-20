@@ -1,0 +1,7 @@
+interface:
+  display_name: "React Component Generator"
+  short_description: "Generates React components with CSS Modules"
+  default_prompt: "Create a React component named <ComponentName> in <Destination>."
+
+policy:
+  allow_implicit_invocation: true
